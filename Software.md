@@ -7,6 +7,11 @@ The major software components are:
 * JQuery
 * BootStrap
 
+# Python library requirements:
+* pytz
+* Flask
+* Flask-Session
+
 # Logger
 The logger.py is setup to run off of a cron job every minute.  This allows the logger to query the 3 channels of the ADC and write the values to the Sqlite database.
 Steps:
